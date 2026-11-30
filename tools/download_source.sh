@@ -115,7 +115,7 @@ download_file 'https://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.gz
 download_file 'https://download.savannah.gnu.org/releases/acl/acl-2.4.0.tar.xz'
 download_file 'https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.78.tar.xz'
 download_file 'https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz'
-download_file 'https://github.com/shadow-maint/shadow/releases/download/4.20.2/shadow-4.20.2.tar.xz'
+download_file 'https://github.com/shadow-maint/shadow/releases/download/4.20.4/shadow-4.20.4.tar.xz'
 download_file 'https://sourceforge.net/projects/psmisc/files/psmisc/psmisc-23.7.tar.xz'
 download_file 'https://ftp.gnu.org/gnu/libtool/libtool-2.6.2.tar.xz'
 download_file 'https://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz'
