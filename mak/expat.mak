@@ -1,4 +1,4 @@
-LFS_EXPAT_VERSION = 2.10.0
+LFS_EXPAT_VERSION = 2.11.0
 LFS_EXPAT_SRC_TAR = $(abspath src/expat-$(LFS_EXPAT_VERSION).tar.xz)
 LFS_EXPAT_SRC_DIR = $(abspath src/expat-$(LFS_EXPAT_VERSION))
 
