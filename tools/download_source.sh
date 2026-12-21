@@ -87,7 +87,7 @@ download_file 'https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz
 download_file 'https://ftp.gnu.org/gnu/gettext/gettext-1.0.tar.xz'
 download_file 'https://ftp.gnu.org/gnu/bison/bison-3.8.2.tar.xz'
 download_file 'https://www.cpan.org/src/5.0/perl-5.44.0.tar.xz'
-download_file 'https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz'
+download_file 'https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz'
 download_file 'https://pypi.org/packages/source/f/flit-core/flit_core-4.2.0.tar.gz'
 download_file 'https://pypi.org/packages/source/p/packaging/packaging-26.4.tar.gz'
 download_file 'https://pypi.org/packages/source/w/wheel/wheel-0.48.0.tar.gz'
